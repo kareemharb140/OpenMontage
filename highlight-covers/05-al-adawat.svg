@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"><defs><radialGradient id="g" cx="50%" cy="50%" r="55%"><stop offset="0" stop-color="#1c1d1b"/><stop offset="1" stop-color="#121212"/></radialGradient></defs>
+<rect width="1080" height="1920" fill="#121212"/><rect width="1080" height="1920" fill="url(#g)"/>
+<circle cx="540" cy="960" r="300" fill="none" stroke="#818B72" stroke-width="3" opacity=".55"/>
+<circle cx="540" cy="960" r="270" fill="none" stroke="#F1EFE7" stroke-width="1.5" opacity=".18"/>
+<circle cx="540" cy="660" r="9" fill="#818B72"/>
+<g transform="translate(540 960) scale(3.6) translate(-50 -50)" fill="none" stroke="#818B72" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="24" width="60" height="40" rx="5"/><path d="M10 74h80"/><path d="M34 33v22M46 30v22M58 36v18" stroke="#F1EFE7"/><rect x="31" y="38" width="6" height="10" fill="#F1EFE7" stroke="none"/><rect x="43" y="36" width="6" height="9" fill="#F1EFE7" stroke="none"/><circle cx="73" cy="62" r="13" fill="#121212" stroke="none"/><circle cx="73" cy="62" r="10" stroke-dasharray="4.5 3.5" stroke-width="5"/><circle cx="73" cy="62" r="4"/></g></svg>
